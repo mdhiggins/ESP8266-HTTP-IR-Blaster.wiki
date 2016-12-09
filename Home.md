@@ -17,25 +17,25 @@ Here is a step by step guide to flashing and getting the script up and running.
 ![image1](https://cloud.githubusercontent.com/assets/3608298/21062505/3d13b6d8-be1f-11e6-80de-1996ac4f03fa.PNG)
 *In this case its COM4, look for the same text in your device manager*
 
-6. Extract NodeMCU Flasher and Run `ESP8266Flasher.exe` (found in /Win32/Release or /Win64/Release)
+6. Extract NodeMCU Flasher and Run `ESP8266Flasher.exe` (found in `/Win32/Release` or `/Win64/Release`)
 
 7. Point to your ESP8266Basic.cpp.bin file
 ![image2](https://cloud.githubusercontent.com/assets/3608298/21062639/c2f739aa-be1f-11e6-9b2d-ac9211028230.PNG)
-![image3](https://cloud.githubusercontent.com/assets/3608298/21062642/c44a846a-be1f-11e6-84ea-26f1b4b1e528.PNG)
+![image3](https://cloud.githubusercontent.com/assets/3608298/21062907/04b046e2-be21-11e6-9144-e32942b69484.PNG)
 
-8. Set your baud rate to 9600 and your flash size to 4M
+8. Set your baud rate to **9600** and your flash size to **4M**
 ![image4](https://cloud.githubusercontent.com/assets/3608298/21062665/d4fe2a46-be1f-11e6-9a3e-02befcb8b524.PNG)
 
-9. Flash (this may take 5-10 minutes). Reboot the device by unplugging and replugging
+9. Flash _(this may take 5-10 minutes)_. Reboot the device by unplugging and replugging or pressing reset button.
 ![image5](https://cloud.githubusercontent.com/assets/3608298/21062672/da8d32c2-be1f-11e6-8b0b-6a2d95dcfa21.PNG)
 
 10. Connect to the WiFi network being broadcast by your ESP8266, starts with ESP**
 ![image7](https://cloud.githubusercontent.com/assets/3608298/21062700/ff8a8e58-be1f-11e6-9005-96ae2331e51c.png)
 
-11. Navigate in your browser to http://192.168.4.1/
+11. Navigate in your browser to `http://192.168.4.1/`
 ![image8](https://cloud.githubusercontent.com/assets/3608298/21062720/1b6a301a-be20-11e6-98a9-967dd697a47d.PNG)
 
-12. Paste the code from default.bas on Github into your textbox for default.bas in the browser
+12. Paste the code from [default.bas](https://github.com/mdhiggins/ESP8266-HTTP-IR-Blaster/blob/master/default.bas) on Github into your textbox for default.bas in the browser
 ![image10](https://cloud.githubusercontent.com/assets/3608298/21062743/2ee88ace-be20-11e6-8438-1db6aef7751f.PNG)
 
 13. Click run which should bring you to the following page
@@ -47,7 +47,7 @@ Here is a step by step guide to flashing and getting the script up and running.
 15. Connect you ESP8266 to your wireless router. This will change the IP address of the ESP8266 and you will need to enter a different address in the URL to access it. Your router should be able to display a list of wireless clients to get you this IP address, or you could hardcode it in the settings panel.
 ![image9](https://cloud.githubusercontent.com/assets/3608298/21062795/7032b720-be20-11e6-9f6f-d4a99c93607a.PNG)
 
-16. Execute IR commands using the http://[IPAddress]/msg?code# where the # corresponds to one of the 6 slots you previously saved.
+16. Execute IR commands using the `http://[IPAddress]/msg?code#` where the `#` corresponds to one of the 6 slots you previously saved.
 
 17. Add pulse/repeat options as needed (see readme)
 
