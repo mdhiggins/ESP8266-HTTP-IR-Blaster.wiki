@@ -56,7 +56,7 @@ Here is a step by step guide to flashing and getting the script up and running.
 
 ![image12](https://cloud.githubusercontent.com/assets/3608298/21062780/5a516cf8-be20-11e6-9222-7ca904dcdfb7.png)
 
-15. Connect you ESP8266 to your wireless router. This will change the IP address of the ESP8266 and you will need to enter a different address in the URL to access it. Your router should be able to display a list of wireless clients to get you this IP address, or you could hard code it in the settings panel.
+15. Connect you ESP8266 to your wireless router. This will change the IP address of the ESP8266 and you will need to enter a different address in the URL to access it. Your router should be able to display a list of wireless clients to get you this IP address, or you could hard code it in the settings panel. Save, then Restart.
 
 ![image9](https://cloud.githubusercontent.com/assets/3608298/21062795/7032b720-be20-11e6-9f6f-d4a99c93607a.PNG)
 
