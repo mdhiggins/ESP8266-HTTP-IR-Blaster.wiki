@@ -3,6 +3,7 @@ Welcome to the ESP8266-HTTP-IR-Blaster wiki!
 Here is a step by step guide to flashing and getting the script up and running.
 
 1. Download the firmware (a .bin file) from here: https://github.com/esp8266/Basic/tree/master/Flasher/Build/4M
+
 *Filename should be ESP8266Basic.cpp.bin*
 
 2. [NodeMCU-flasher software](https://github.com/nodemcu/nodemcu-flasher)
