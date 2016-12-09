@@ -38,18 +38,18 @@ Here is a step by step guide to flashing and getting the script up and running.
 12. Paste the code from [default.bas](https://github.com/mdhiggins/ESP8266-HTTP-IR-Blaster/blob/master/default.bas) on Github into your textbox for default.bas in the browser
 ![image10](https://cloud.githubusercontent.com/assets/3608298/21062743/2ee88ace-be20-11e6-8438-1db6aef7751f.PNG)
 
-13. Click run which should bring you to the following page
+13. Click `[RUN]` which should bring you to the following page
 ![image11](https://cloud.githubusercontent.com/assets/3608298/21062762/3edae954-be20-11e6-8c92-2430f49d6d47.png)
 
-14. Point your remote at the IR receiver and press whichever button you wish to capture. Name this code and save it to one of the 6 slots
+14. Point your remote at the IR receiver and press whichever button you wish to capture. The code should appear in the first text box. Name this code and save it to one of the 6 slots
 ![image12](https://cloud.githubusercontent.com/assets/3608298/21062780/5a516cf8-be20-11e6-9222-7ca904dcdfb7.png)
 
-15. Connect you ESP8266 to your wireless router. This will change the IP address of the ESP8266 and you will need to enter a different address in the URL to access it. Your router should be able to display a list of wireless clients to get you this IP address, or you could hardcode it in the settings panel.
+15. Connect you ESP8266 to your wireless router. This will change the IP address of the ESP8266 and you will need to enter a different address in the URL to access it. Your router should be able to display a list of wireless clients to get you this IP address, or you could hard code it in the settings panel.
 ![image9](https://cloud.githubusercontent.com/assets/3608298/21062795/7032b720-be20-11e6-9f6f-d4a99c93607a.PNG)
 
 16. Execute IR commands using the `http://[IPAddress]/msg?code#` where the `#` corresponds to one of the 6 slots you previously saved.
 
-17. Add pulse/repeat options as needed (see readme)
+17. Add pulse/repeat options as needed (see Readme)
 
-18. To set this up with Alexa you will need to forward an external port to this device and make an IFTTT trigger that points to the device
+18. To set this up with Alexa you will need to forward an external port to this device and make an IFTTT trigger that points to the device. For example I'm forwarding port 8081 to my device and then pointing IFTTT to my external IP address.
 ![ifttt-example](https://cloud.githubusercontent.com/assets/3608298/21062872/ce8d0302-be20-11e6-8225-8e77f96e36f7.PNG)
