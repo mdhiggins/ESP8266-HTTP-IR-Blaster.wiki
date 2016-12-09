@@ -19,7 +19,7 @@ Here is a step by step guide to flashing and getting the script up and running.
 
 6. Extract NodeMCU Flasher and Run `ESP8266Flasher.exe` (found in `/Win32/Release` or `/Win64/Release`)
 
-7. Point to your ESP8266Basic.cpp.bin file
+7. Point to your ESP8266Basic.cpp.bin file and set offset to 0x00000
 ![image2](https://cloud.githubusercontent.com/assets/3608298/21062639/c2f739aa-be1f-11e6-9b2d-ac9211028230.PNG)
 ![image3](https://cloud.githubusercontent.com/assets/3608298/21062907/04b046e2-be21-11e6-9144-e32942b69484.PNG)
 
