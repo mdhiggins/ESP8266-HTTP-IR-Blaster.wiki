@@ -48,6 +48,7 @@ Here is a step by step guide to flashing and getting the script up and running.
 ![image9](https://cloud.githubusercontent.com/assets/3608298/21062795/7032b720-be20-11e6-9f6f-d4a99c93607a.PNG)
 
 16. Execute IR commands using the `http://[IPAddress]/msg?code#` where the `#` corresponds to one of the 6 slots you previously saved.
+![final](https://cloud.githubusercontent.com/assets/3608298/21063410/7eddc794-be23-11e6-8f75-a65225585201.PNG)
 
 17. Add pulse/repeat options as needed (see Readme)
 
